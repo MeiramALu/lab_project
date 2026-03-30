@@ -1,0 +1,66 @@
+{% extends 'lab/base.html' %}
+
+{% block title %}Новости и события | KAZNU INSTITUTE{% endblock %}
+
+{% block content %}
+<div class="row mb-5 text-center">
+    <div class="col-12">
+        <span class="section-subtitle">ИНФОРМАЦИОННЫЙ ЦЕНТР</span>
+        <h2 class="section-title mb-0">Все новости и объявления</h2>
+    </div>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="bg-white rounded-4 shadow-sm p-4 p-md-5 border" style="border-color: #e2e8f0 !important;">
+            
+            <div class="news-item pt-0">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="news-date mb-0"><i class="bi bi-calendar3 me-2"></i>28 Марта 2026</div>
+                    <span class="badge bg-primary bg-opacity-10 text-primary">Исследования</span>
+                </div>
+                <a href="#" class="news-title d-block mb-2 fs-5">Успешное тестирование платформы IMIO2 на производстве</a>
+                <p class="text-muted mb-0">Алгоритмы предиктивной аналитики показали повышение точности расчетов теплообмена на 14% при выплавке новых сплавов. Следующий этап — внедрение системы на партнерском заводе.</p>
+            </div>
+            
+            <div class="news-item">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="news-date mb-0"><i class="bi bi-calendar3 me-2"></i>22 Марта 2026</div>
+                    <span class="badge bg-success bg-opacity-10 text-success">Образование</span>
+                </div>
+                <a href="#" class="news-title d-block mb-2 fs-5">Открыт набор студентов в лабораторию IQuat</a>
+                <p class="text-muted mb-0">Приглашаем студентов 3-4 курсов кафедры компьютерной инженерии для участия в разработке новых IoT-сенсоров для мониторинга качества воздуха в помещениях.</p>
+            </div>
+
+            <div class="news-item">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="news-date mb-0"><i class="bi bi-calendar3 me-2"></i>15 Марта 2026</div>
+                    <span class="badge bg-primary bg-opacity-10 text-primary">Исследования</span>
+                </div>
+                <a href="#" class="news-title d-block mb-2 fs-5">Публикация статьи по архитектуре PINN в международном журнале</a>
+                <p class="text-muted mb-0">Команда исследователей Lab. Компьютерных наук представила новый подход к обучению нейросетей на базе физических законов. Статья проиндексирована в Scopus.</p>
+            </div>
+
+            <div class="news-item pb-0 border-0">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <div class="news-date mb-0"><i class="bi bi-calendar3 me-2"></i>10 Марта 2026</div>
+                    <span class="badge bg-info bg-opacity-10 text-info">Мероприятия</span>
+                </div>
+                <a href="#" class="news-title d-block mb-2 fs-5">Запуск новой платформы для онлайн-курсов</a>
+                <p class="text-muted mb-0">Институт завершил внутреннее тестирование новой образовательной платформы, разработанной нашими студентами на базе Django. Платформа готова к приему первых потоков слушателей.</p>
+            </div>
+
+        </div>
+        
+        <nav class="mt-5" aria-label="Навигация по новостям">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled"><a class="page-link" href="#">Назад</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">Вперед</a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+{% endblock %}

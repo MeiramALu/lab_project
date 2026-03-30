@@ -1,0 +1,106 @@
+{% extends 'lab/base.html' %}
+
+{% block title %}Все проекты | KAZNU INSTITUTE{% endblock %}
+
+{% block content %}
+<div class="row mb-5 text-center">
+    <div class="col-12">
+        <span class="section-subtitle">ПОРТФОЛИО И РАЗРАБОТКИ</span>
+        <h2 class="section-title mb-0">Каталог проектов</h2>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-12">
+        <h3 class="fw-bold border-bottom pb-2" style="color: #1e293b;">Научно-исследовательские проекты (R&D)</h3>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between mb-2">
+                    <h5 class="card-title text-primary fw-bold">PINN: Нейросети в физике</h5>
+                    <i class="bi bi-cpu fs-4 text-muted"></i>
+                </div>
+                <h6 class="card-subtitle mb-3 text-muted">Machine Learning / Deep Learning</h6>
+                <p class="card-text">Применение физически информированных нейронных сетей для решения сложных дифференциальных уравнений, моделирования процессов и оптимизации инженерных задач.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between mb-2">
+                    <h5 class="card-title text-primary fw-bold">5G-Архитектура</h5>
+                    <i class="bi bi-broadcast-pin fs-4 text-muted"></i>
+                </div>
+                <h6 class="card-subtitle mb-3 text-muted">Телекоммуникации / Сети</h6>
+                <p class="card-text">Исследование и оптимизация протоколов передачи данных для сетей пятого поколения. Разработка решений для снижения задержек и повышения пропускной способности.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between mb-2">
+                    <h5 class="card-title text-primary fw-bold">IMIO2: Металлургия</h5>
+                    <i class="bi bi-gear-wide-connected fs-4 text-muted"></i>
+                </div>
+                <h6 class="card-subtitle mb-3 text-muted">Industry 4.0 / Предиктивная аналитика</h6>
+                <p class="card-text">Программный комплекс для расчета и моделирования металлургических процессов. Анализ теплообмена и автоматизация расчетов на реальном производстве.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between mb-2">
+                    <h5 class="card-title text-primary fw-bold">IQuat: Умный дом</h5>
+                    <i class="bi bi-house-gear fs-4 text-muted"></i>
+                </div>
+                <h6 class="card-subtitle mb-3 text-muted">IoT / Smart Systems</h6>
+                <p class="card-text">Комплексная IoT-система мониторинга показателей "умного дома". Сбор, анализ и визуализация данных с датчиков в режиме реального времени.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-12">
+        <h3 class="fw-bold border-bottom pb-2" style="color: #1e293b;">Академические и инфраструктурные платформы</h3>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0" style="border-left: 4px solid #10b981 !important;">
+            <div class="card-body p-4">
+                <h5 class="card-title text-success fw-bold">Платформа для онлайн-курсов</h5>
+                <h6 class="card-subtitle mb-3 text-muted">Web Development / Django Backend</h6>
+                <p class="card-text">Разработка масштабируемой образовательной платформы с личными кабинетами студентов, отслеживанием прогресса и интеграцией видеоматериалов.</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-4 px-4">
+                <a href="#" class="btn btn-outline-success btn-sm">Перейти к репозиторию</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0" style="border-left: 4px solid #0ea5e9 !important;">
+            <div class="card-body p-4">
+                <h5 class="card-title text-info fw-bold">Система управления конференциями</h5>
+                <h6 class="card-subtitle mb-3 text-muted">Fullstack / Автоматизация процессов</h6>
+                <p class="card-text">Создание единого центра для регистрации участников, подачи тезисов и автоматического составления расписания научных мероприятий и сессий.</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-4 px-4">
+                <a href="#" class="btn btn-outline-info btn-sm">Архитектура проекта</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

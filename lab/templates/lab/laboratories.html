@@ -1,0 +1,109 @@
+{% extends 'lab/base.html' %}
+{% load static %}
+{% block title %}Лаборатории и Команда | KAZNU INSTITUTE{% endblock %}
+
+{% block content %}
+<div class="row mb-5 text-center">
+    <div class="col-12">
+        <span class="section-subtitle">ИНФРАСТРУКТУРА</span>
+        <h2 class="section-title mb-0">Наши научные лаборатории</h2>
+    </div>
+</div>
+
+<div class="row g-4 justify-content-center mb-5 pb-4 border-bottom">
+    <div class="col-md-6 col-lg-4">
+        <div class="institute-card">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Компьютерная инженерия">
+            <div class="card-body p-4 text-center d-flex flex-column">
+                <h3 class="card-title">Lab. Компьютерной инженерии</h3>
+                <p class="card-text flex-grow-1">
+                    Защита цифровых активов, аудит безопасности и разработка высоконадежных протоколов шифрования и передачи данных.
+                </p>
+                <div class="mt-3">
+                    <a href="{% url 'projects' %}" class="link-more">Проекты лаборатории <i class="bi bi-arrow-right-short"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+        <div class="institute-card">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Компьютерные науки">
+            <div class="card-body p-4 text-center d-flex flex-column">
+                <h3 class="card-title">Lab. Компьютерных наук</h3>
+                <p class="card-text flex-grow-1">
+                    Ведущий центр разработки и обучения нейросетей, машинного обучения, а также анализа и визуализации больших данных.
+                </p>
+                <div class="mt-3">
+                    <a href="{% url 'projects' %}" class="link-more">Проекты лаборатории <i class="bi bi-arrow-right-short"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+        <div class="institute-card">
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Квантовые вычисления">
+            <div class="card-body p-4 text-center d-flex flex-column">
+                <h3 class="card-title">Lab. Разработки программного обеспечения</h3>
+                <p class="card-text flex-grow-1">
+                    Фундаментальные исследования в области проектирования и оптимизации сложнейших вычислительных процессов.
+                </p>
+                <div class="mt-3">
+                    <a href="{% url 'projects' %}" class="link-more">Проекты лаборатории <i class="bi bi-arrow-right-short"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-5 text-center mt-5">
+    <div class="col-12">
+        <span class="section-subtitle">ЛЮДИ И НАУКА</span>
+        <h2 class="section-title mb-0">Команда исследователей</h2>
+        <p class="text-muted mt-3 mx-auto" style="max-width: 600px;">
+            Наш институт объединяет опытных профессоров, талантливых инженеров и перспективных студентов для решения передовых технологических задач.
+        </p>
+    </div>
+</div>
+
+<div class="row g-4 justify-content-center">
+    
+    <div class="col-md-6 col-lg-3 text-center">
+        <div class="bg-white p-4 rounded-4 shadow-sm border h-100" style="border-color: #e2e8f0 !important;">
+            <img src="{% static 'img/1.png' %}" alt="Руководитель" class="rounded-circle mb-3 border border-3 border-white shadow" style="width: 120px; height: 120px; object-fit: cover;">
+            <h5 class="fw-bold mb-1" style="color: #1e293b;">Ахмет Ахметов</h5>
+            <p class="text-primary fw-semibold" style="font-size: 0.85rem;">Исследователь</p>
+            <p class="text-muted small mb-0">Исследователь , эксперт в области квантовых вычислений и системной архитектуры.</p>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-3 text-center">
+        <div class="bg-white p-4 rounded-4 shadow-sm border h-100" style="border-color: #e2e8f0 !important;">
+            <img src="{% static 'img/1.png' %}" alt="Инженер" class="rounded-circle mb-3 border border-3 border-white shadow" style="width: 120px; height: 120px; object-fit: cover;">
+            <h5 class="fw-bold mb-1" style="color: #1e293b;">Ахмет Ахметов</h5>
+            <p class="text-primary fw-semibold" style="font-size: 0.85rem;">Lead ML Engineer</p>
+            <p class="text-muted small mb-0">Руководитель проектов по глубокому обучению. Курирует разработку архитектуры PINN.</p>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-3 text-center">
+        <div class="bg-white p-4 rounded-4 shadow-sm border h-100" style="border-color: #e2e8f0 !important;">
+            <img src="{% static 'img/1.png' %}" alt="Разработчик" class="rounded-circle mb-3 border border-3 border-white shadow" style="width: 120px; height: 120px; object-fit: cover;">
+            <h5 class="fw-bold mb-1" style="color: #1e293b;">Ахмет Ахметов</h5>
+            <p class="text-primary fw-semibold" style="font-size: 0.85rem;">Backend Developer</p>
+            <p class="text-muted small mb-0">Специалист по инфраструктуре, микросервисам и протоколам передачи данных 5G-сетей.</p>
+        </div>
+    </div>
+
+    <div class="col-md-6 col-lg-3 text-center">
+        <div class="bg-white p-4 rounded-4 shadow-sm border h-100" style="border-color: #e2e8f0 !important;">
+            <img src="{% static 'img/1.png' %}" alt="Студент-исследователь" class="rounded-circle mb-3 border border-3 border-white shadow" style="width: 120px; height: 120px; object-fit: cover;">
+            <h5 class="fw-bold mb-1" style="color: #1e293b;">Ахмет Ахметов</h5>
+            <p class="text-primary fw-semibold" style="font-size: 0.85rem;">Младший исследователь</p>
+            <p class="text-muted small mb-0">Студент 3-го курса. Разрабатывает системы автоматизации и занимается интеграцией IoT-решений.</p>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

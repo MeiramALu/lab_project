@@ -1,0 +1,14 @@
+# Виртуальное окружение
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# База данных Django (в локальном проекте ее лучше не пушить)
+db.sqlite3
+
+# Файлы IDE (например, PyCharm или VS Code)
+.idea/
+.vscode/
